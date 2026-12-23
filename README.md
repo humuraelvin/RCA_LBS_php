@@ -2,7 +2,7 @@
 
 ## Live demo
 
-**https://library-management-system.vercel.app**
+**https://library-management-system-chi-one.vercel.app**
 
 This repository is a dump of several PHP/MySQL school projects from Rwanda Coding Academy
 (logbook registry, CRUD exercises, HR/payroll apps, a hostel site, and more). None of them can run
