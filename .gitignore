@@ -1,0 +1,10 @@
+# Next.js app in web/
+web/node_modules
+web/.next
+web/out
+web/.vercel
+web/next-env.d.ts
+web/*.tsbuildinfo
+.env*
+.vercel
+.DS_Store
